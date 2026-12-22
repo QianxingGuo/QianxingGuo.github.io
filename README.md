@@ -1,24 +1,24 @@
-# 郭谦行 | Qianxing Guo
+# Qianxing Guo
 
-电子与计算机工程本科生，关注大语言模型量化、多模态模型与后训练。
+Undergraduate in Electronic and Computer Engineering, focused on large language model quantization, multimodal models, and post-training.
 
-## 教育
+## Education
 
-- 南洋理工大学（NTU）EEE，3+1+1 项目（2026.08—至今）
-- 上海交通大学，电子与计算机工程本科（2023.09—2027.08）
+- Nanyang Technological University (NTU), EEE, 3+1+1 program (Aug 2026–Present)
+- Shanghai Jiao Tong University, undergraduate in Electronic and Computer Engineering (Sep 2023–Aug 2027)
 
-## 研究与实习
+## Research and Internships
 
-**上海交通大学 MIFA Lab · 科研实习生**（2026.07—至今）：研究大语言模型低比特量化，探索 PTQ、QAT 与量化蒸馏。
+**MIFA Lab, Shanghai Jiao Tong University · Research Intern** (Jul 2026–Present): Researching low-bit quantization of large language models, including PTQ, QAT, and quantization distillation.
 
-**商汤科技 · 算法研究实习生**（2026.01—2026.04）：参与多模态模型和检测数据相关研究。
+**SenseTime · Algorithm Research Intern** (Jan 2026–Apr 2026): Participated in research on multimodal models and detection data.
 
-## 项目
+## Projects
 
-**NanoOCR**：个人 OCR 模型项目。
+**NanoOCR**: A personal OCR model project.
 
-## 技术
+## Skills
 
-Python、C/C++、Linux、PyTorch、Transformers；大语言模型、多模态模型与后训练。
+Python, C/C++, Linux, PyTorch, Transformers; large language models, multimodal models, and post-training.
 
 [GitHub](https://github.com/QianxingGuo)
